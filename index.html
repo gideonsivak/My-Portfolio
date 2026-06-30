@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Professional Portfolio</title>
+    
+    <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow-sm main-navbar">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-primary text-uppercase" href="#">Portfolio.</a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav gap-2">
+                    <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#profile">Profile</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#journey">Journey</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#major-projects">Featured</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#all-projects">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link btn btn-primary btn-sm text-white px-3 dynamic-nav-btn" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <header class="hero-section text-center d-flex align-items-center justify-content-center">
+        <div class="container">
+            <h1 class="display-3 fw-bold text-dark">Hello, I'm <span class="text-primary">Gideon Sivakumar</span></h1>
+            <p class="lead text-secondary fs-4">Master Programme Student & Full-Stack Developer</p>
+            <a href="#contact" class="btn btn-primary btn-lg px-4 py-2 mt-3 shadow-sm rounded-pill">Let's Connect</a>
+        </div>
+    </header>
+
+
+    <section id="profile" class="container my-5 py-5 section-offset">
+        <div class="row align-items-center">
+            <div class="col-md-5 text-center mb-4 mb-md-0">
+                <img src="ASSETS/me.jpg" alt="Profile Photo" class="img-fluid rounded-circle shadow-lg profile-img border border-4 border-white">
+            </div>
+            <div class="col-md-7">
+                <h2 class="mb-4 fw-bold text-dark">Profile Details</h2>
+                
+                <div class="mb-4">
+                    <h5 class="text-primary fw-bold">🎓 Education</h5>
+                    <div class="ps-3 border-start border-2 border-primary">
+                        <p class="mb-1 fw-bold text-dark">Master Programme in Computer Science / IT</p>
+                        <p class="text-muted small">University Name | 2024 - 2026</p>
+                    </div>
+                </div>
+
+                <div>
+                    <h5 class="text-success fw-bold">💼 Work Experience</h5>
+                    <div class="ps-3 border-start border-2 border-success mb-3">
+                        <p class="mb-1 fw-bold text-dark">Junior Web Developer (Intern)</p>
+                        <p class="text-muted small">Tech Solutions Ltd | 2025 - Present</p>
+                    </div>
+                    <div class="ps-3 border-start border-2 border-success">
+                        <p class="mb-1 fw-bold text-dark">Freelance UI Designer</p>
+                        <p class="text-muted small">Remote | 2023 - 2024</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="journey" class="bg-light py-5 border-top border-bottom section-offset">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold text-dark">My Journey</h2>
+            <div class="row text-center justify-content-center align-items-center g-3">
+                <div class="col-md-3">
+                    <div class="p-4 bg-white shadow-sm rounded-4 journey-box">
+                        <div class="fs-1 text-primary mb-2">🚀</div>
+                        <h5 class="fw-bold text-dark">sdasd</h5>
+                        <p class="text-muted small mb-0">Initial phase & basic fundamentals learning.</p>
+                    </div>
+                </div>
+                <div class="col-md-1 d-none d-md-block fs-2 text-muted">➔</div>
+                <div class="col-md-3">
+                    <div class="p-4 bg-white shadow-sm rounded-4 journey-box">
+                        <div class="fs-1 text-warning mb-2">💻</div>
+                        <h5 class="fw-bold text-dark">wdsdd</h5>
+                        <p class="text-muted small mb-0">Advanced master level coding implementation.</p>
+                    </div>
+                </div>
+                <div class="col-md-1 d-none d-md-block fs-2 text-muted">➔</div>
+                <div class="col-md-3">
+                    <div class="p-4 bg-white shadow-sm rounded-4 journey-box">
+                        <div class="fs-1 text-success mb-2">🏆</div>
+                        <h5 class="fw-bold text-dark">Success</h5>
+                        <p class="text-muted small mb-0">Launching live full-stack dynamic platforms.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="major-projects" class="container my-5 py-5 section-offset">
+        <h2 class="text-center mb-5 fw-bold text-dark">Featured Major Projects</h2>
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 shadow border-0 card-hover">
+                    <div class="card-body p-4">
+                        <span class="badge bg-danger mb-3 px-3 py-2 rounded-pill">Major 01</span>
+                        <h4 class="card-title fw-bold text-dark">E-Commerce Architecture</h4>
+                        <p class="card-text text-muted">High-performance digital store built using master coding structures.</p>
+                        <a href="#" class="btn btn-outline-primary btn-sm mt-2 rounded-pill">Source Code</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 shadow border-0 card-hover">
+                    <div class="card-body p-4">
+                        <span class="badge bg-danger mb-3 px-3 py-2 rounded-pill">Major 02</span>
+                        <h4 class="card-title fw-bold text-dark">AI Predictive System</h4>
+                        <p class="card-text text-muted">Machine learning model wrapper to forecast dynamic data distributions.</p>
+                        <a href="#" class="btn btn-outline-primary btn-sm mt-2 rounded-pill">Source Code</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-12">
+                <div class="card h-100 shadow border-0 card-hover">
+                    <div class="card-body p-4">
+                        <span class="badge bg-danger mb-3 px-3 py-2 rounded-pill">Major 03</span>
+                        <h4 class="card-title fw-bold text-dark">Automated CMS Script</h4>
+                        <p class="card-text text-muted">Dynamic web layout generator developed entirely using optimized JavaScript.</p>
+                        <a href="#" class="btn btn-outline-primary btn-sm mt-2 rounded-pill">Source Code</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="all-projects" class="bg-light py-5 section-offset">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold text-dark">All Projects Gallery</h2>
+            <div class="row g-3">
+                <div class="col-6 col-md-4 col-lg-3"><div class="p-4 bg-white text-center border rounded-3 shadow-sm grid-item">Project Alpha</div></div>
+                <div class="col-6 col-md-4 col-lg-3"><div class="p-4 bg-white text-center border rounded-3 shadow-sm grid-item">Project Beta</div></div>
+                <div class="col-6 col-md-4 col-lg-3"><div class="p-4 bg-white text-center border rounded-3 shadow-sm grid-item">Project Gamma</div></div>
+                <div class="col-6 col-md-4 col-lg-3"><div class="p-4 bg-white text-center border rounded-3 shadow-sm grid-item">Project Delta</div></div>
+                <div class="col-6 col-md-4 col-lg-3"><div class="p-4 bg-white text-center border rounded-3 shadow-sm grid-item">Project Epsilon</div></div>
+                <div class="col-6 col-md-4 col-lg-3"><div class="p-4 bg-white text-center border rounded-3 shadow-sm grid-item">Project Zeta</div></div>
+                <div class="col-6 col-md-4 col-lg-3"><div class="p-4 bg-white text-center border rounded-3 shadow-sm grid-item">Project Eta</div></div>
+                <div class="col-6 col-md-4 col-lg-3"><div class="p-4 bg-white text-center border rounded-3 shadow-sm grid-item">Project Theta</div></div>
+            </div>
+        </div>
+    </section>
+
+
+    <footer id="contact" class="bg-dark text-white text-center py-5">
+        <div class="container">
+            <h3 class="mb-3 fw-bold">Get In Touch</h3>
+            <p class="text-muted mb-4">Feel free to contact me for collaboration or opportunities.</p>
+            <p class="mb-1">📧 Email: <a href="mailto:yourmail@example.com" class="text-white text-decoration-none">gideonsivak2007@gmail.com</a></p>
+            <p class="mb-4">📞 Phone: +94 077 694 7989</p>
+            
+            <div class="d-flex justify-content-center gap-3 my-3">
+                <a href="#" class="text-white-50 text-decoration-none footer-link">GitHub</a>
+                <span class="text-muted">|</span>
+                <a href="#" class="text-white-50 text-decoration-none footer-link">LinkedIn</a>
+                <span class="text-muted">|</span>
+                <a href="#" class="text-white-50 text-decoration-none footer-link">Twitter</a>
+            </div>
+            <hr class="bg-secondary my-4">
+            <p class="mb-0 text-muted small">&copy; 2026 [Your Name]. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="bootstrap-5.3.8-dist/js/bootstrap.min.js"></script>
+</body>
+</html>

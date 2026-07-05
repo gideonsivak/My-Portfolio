@@ -1,85 +1,138 @@
-/* Navbar Custom Elements styling */
-.main-navbar {
-    backdrop-filter: blur(10px); /* Gives a premium glassy look if transparent */
-    background-color: rgba(33, 37, 41, 0.95) !important; 
-    transition: all 0.3s ease;
-}
-
-/* Offset padding so top navbar doesn't cover section titles when clicking links */
-.section-offset {
-    scroll-margin-top: 70px;
-}
-
-/* Dynamic Button in Navbar alignment */
-.dynamic-nav-btn {
-    border-radius: 20px;
-    font-weight: 500;
-}
-.dynamic-nav-btn:hover {
-    background-color: #0b5ed7 !important;
-    box-shadow: 0 4px 10px rgba(13, 110, 253, 0.3);
-}
-
-/* Fix for Hero section to push content below the fixed top navbar */
-.hero-section {
-    padding-top: 80px !important;
-}
-
-html {
-    scroll-behavior: smooth;
-}
+/* ========================================================== --> */
+/* தற்காலிக பேக்ரவுண்ட் கலர் (Temporary Check) ================= --> */
+/* ========================================================== --> */
 
 body {
-    background-color: #fafbfc;
+    background-color: #0a0a0a !important;
+    /* தற்காலிகமாக மொத்த பக்கத்தையும் கறுப்பு நிறமாக மாற்றுகிறது */
 }
 
-.hero-section {
-    min-height: 70vh;
-    background: radial-gradient(circle at 10% 20%, rgb(239, 246, 255) 0%, rgb(219, 234, 254) 100%);
+/* ========================================================== --> */
+
+
+/* ========================================================== --> */
+/* டாப் நேவிகேஷன் பார் ஆரம்பம் ================================== --> */
+/* ========================================================== --> */
+
+/* லோகோ மற்றும் எழுத்துக்களின் தடிமன் */
+.fw-black {
+    font-weight: 900 !important;
 }
 
-.profile-img {
-    width: 220px;
-    height: 220px;
-    object-fit: cover;
-    transition: transform 0.4s ease;
+.letter-spacing-2 {
+    letter-spacing: 2px;
 }
 
-.profile-img:hover {
-    transform: scale(1.05);
-}
-
-.journey-box {
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.journey-box:hover {
-    transform: translateY(-8px);
-    box-shadow: 0 1rem 3rem rgba(0,0,0,.125)!important;
-}
-
-.card-hover {
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.card-hover:hover {
-    transform: translateY(-10px);
-    box-shadow: 0 1rem 2rem rgba(0,0,0,.15)!important;
-}
-
-.grid-item {
+/* மெனு லிங்க்ஸ்களின் பிரீமியம் லுக் ஸ்டைல் */
+.navbar-nav .nav-link {
+    font-size: 1rem !important;
+    letter-spacing: 1.5px !important;
+    font-weight: 700 !important;
+    text-transform: uppercase;
+    opacity: 0.85;
     transition: all 0.3s ease;
-    cursor: pointer;
-    font-weight: 500;
-    color: #4a5568;
 }
 
-.grid-item:hover {
-    background-color: #0d6efd !important;
-    color: #ffffff !important;
-    transform: scale(1.03);
+/* மவுஸ் வைக்கும் போது சிவப்பு நிறமாக மாறும் எஃபெக்ட் */
+.navbar-nav .nav-link:hover {
+    color: #dc3545 !important;
+    opacity: 1;
+    transform: translateY(-1px);
 }
 
-.footer-link:hover {
-    color: #fff !important;
+/* லெட்ஸ் டாக் பட்டன் ஸ்டைல் மாடர்ன் ஷேப் (Rounded-0) */
+.btn-danger {
+    background-color: #dc3545 !important;
+    border: none !important;
+    letter-spacing: 1px;
+    transition: all 0.3s ease !important;
 }
+
+/* பட்டன் ஹோவர் எஃபெக்ட் */
+.btn-danger:hover {
+    background-color: #bd2130 !important;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(220, 53, 69, 0.4);
+}
+
+/* மொபைல் வியூவில் மெனு பேடிங் சரிசெய்தல் */
+@media (max-width: 991.98px) {
+    .navbar-collapse {
+        background-color: #0a0a0a;
+        padding: 20px;
+        margin-top: 15px;
+        border-radius: 8px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    }
+
+    .navbar-nav .nav-item {
+        margin: 10px 0;
+    }
+
+    .nav-btn-wrapper {
+        margin-top: 15px;
+        width: 100%;
+    }
+}
+
+/* ========================================================== --> */
+/* டாப் நேவிகேஷன் பார் முடிவு ==================================== --> */
+/* ========================================================== --> */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ========================================================== --> */
+/* டாப் நேவிகேஷன் பார் ரெஸ்பான்சிவ் மீடியா குவெரி ஆரம்பம் ======== --> */
+/* ========================================================== --> */
+
+/* லேப்டாப்பை விட சிறிய திரைகள் மற்றும் மொபைல் போன்களுக்கானது (Breakpoint: 991.98px) */
+@media (max-width: 991.98px) {
+
+    /* மொபைலில் மெனு பட்டனை அழுத்தும்போது வரும் பாக்ஸ் ஸ்டைல் */
+    .navbar-collapse {
+        background-color: #0c0c0c !important;
+        /* மொபைல் மெனுவுக்கு பின்னால் வரும் அடர்ந்த கறுப்பு நிறம் */
+        padding: 25px !important;
+        margin-top: 15px !important;
+        border: 1px solid #1a1a1a !important;
+        /* பாக்ஸ் வடிவத்தை தூக்கிக் காட்ட ஒரு மெல்லிய பார்டர் */
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.7) !important;
+    }
+
+    /* மொபைல் மெனுவில் ஒவ்வொரு லிங்க்கும் ஒன்றன் கீழ் ஒன்றாக வரும்போது இருக்கும் இடைவெளி */
+    .navbar-nav .nav-item {
+        margin: 12px 0 !important;
+        width: 100% !important;
+        text-align: center !important;
+        /* எழுத்துக்களை நடுவில் கொண்டு வரும் */
+    }
+
+    /* மொபைலில் "LET'S TALK" பட்டன் முழு அகலத்திற்கு (Full Width) மாற */
+    .nav-btn-wrapper {
+        margin-top: 20px !important;
+        width: 100% !important;
+    }
+
+    .nav-btn-wrapper .btn {
+        width: 100% !important;
+        /* பட்டனை பாக்ஸ் முழுக்க நீட்டச் செய்யும் */
+        padding: 12px 0 !important;
+    }
+}
+
+/* ========================================================== --> */
+/* டாப் நேவிகேஷன் பார் ரெஸ்பான்சிவ் மீடியா குவெரி முடிவு ========== --> */
+/* ========================================================== --> */

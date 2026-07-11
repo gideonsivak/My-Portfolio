@@ -18,7 +18,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
     <!-- Oswald எழுத்துருவை இறக்குமதி செய்தல் -->
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -80,7 +80,7 @@
     <!-- ========================================================== -->
 
 
-    <!-- ========================================================== -->
+     <!-- ========================================================== -->
     <!-- ஹீரோ செக்ஷன் ஆரம்பம் ======================================== -->
     <!-- ========================================================== -->
     <section class="hero-section d-flex align-items-center">
@@ -88,7 +88,7 @@
             <div class="row">
                 <div class="col-lg-8">
                     <!-- 1. தொழில்முறை அடையாளம் -->
-                    <p class="text-danger fw-bold mb-3" style="letter-spacing: 2px;">WEB DEVELOPER & DESIGNER</p>
+                    <p class="text-danger fw-bold mb-3" style="letter-spacing: 2px;">WEB DEVELOPER & BI DEVELOPER</p>
 
                     <!-- 2. பெயர் (GIDEON SIVAKUMAR) -->
                     <h1 class="hero-title text-white mb-4">
@@ -117,6 +117,58 @@
     <!-- ========================================================== -->
     <!-- ஹீரோ செக்ஷன் முடிவு ======================================== -->
     <!-- ========================================================== -->
+
+    <!-- ================================================================================= -->
+    <!-- 📍 இடது பக்க வெர்டிகல் லொகேஷன் டெக்ஸ்ட் பகுதி (Vertical Location Text)              -->
+    <!-- ================================================================================= -->
+    <div class="hero-location-wrapper">
+        <!-- 'hero-location-wrapper' என்பது இந்த முழு இடது பக்க கோட்டையும் டெக்ஸ்ட்டையும் பிடித்து வைக்கும் பாக்ஸ் -->
+
+        <!-- ஒரு சிறிய சிவப்பு நிற புள்ளி மற்றும் செங்குத்து கோடு (Line & Dot Indicator) -->
+        <div class="location-line-indicator"></div>
+
+        <!-- உண்மையான லொகேஷன் உரை பகுதி -->
+        <span class="location-text text-uppercase">
+            BASED IN JAFFNA, NORTHERN PROVINCE, SRI LANKA
+        </span>
+        <!-- 'text-uppercase' என்பது பூட்ஸ்டார்ப் கிளாஸ், இது லொகேஷனை CAPITAL LETTERS ஆக மாற்றும் -->
+    </div>
+    <!-- ================================================================================= -->
+    <!-- 📍 இடது பக்க வெர்டிகல் லொகேஷன் டெக்ஸ்ட் பகுதி முடிவு                                -->
+    <!-- ================================================================================= -->
+
+    <!-- ================================================================================= -->
+    <!-- 🔄 வலது பக்க கீழ் மூலை சுழலும் ஸ்க்ரோல் டவுன் பேட்ஜ் (Circular Scroll Down Badge)        -->
+    <!-- ================================================================================= -->
+    <div class="scroll-down-badge">
+        <!-- 'scroll-down-badge' என்பது வட்டி வடிவ பேட்ஜை வலது ஓரத்தில் நிலைநிறுத்தும் முதன்மை பாக்ஸ் -->
+
+        <!-- வட்ட வடிவில் சுழலும் உரை பகுதி (Rotating Text) -->
+        <div class="rotated-text">
+            <!-- SVG (Scalable Vector Graphics) மூலம் 'SCROLL DOWN • SCROLL DOWN •' என்ற உரையை வட்டப்பாதையில் திருப்புகிறோம் -->
+            <svg viewBox="0 0 100 100" width="90" height="90">
+                <defs>
+                    <!-- எழுத்துக்கள் சுழல வேண்டிய வட்டப்பாதையின் அளவு (Path Definition) -->
+                    <path id="circlePath" d="M 50, 50 m -35, 0 a 35,35 0 1,1 70,0 a 35,35 0 1,1 -70,0" />
+                </defs>
+                <text fill="rgba(255, 255, 255, 0.5)" font-size="8.5" font-weight="700" letter-spacing="2.5">
+                    <!-- textPath மூலம் நாம் உருவாக்கிய வட்டப்பாதையில் டெக்ஸ்ட்டை இணைக்கிறோம் -->
+                    <textPath href="#circlePath">SCROLL DOWN • SCROLL DOWN •</textPath>
+                </text>
+            </svg>
+        </div>
+
+        <!-- நடுவில் இருக்கும் சிவப்பு நிற வட்டமும், கீழே காட்டும் அம்புக்குறியும் (Center Arrow Button) -->
+        <div class="arrow-circle">
+            <!-- பூட்ஸ்டார்ப்பின் கீழ் நோக்கிய அம்புக்குறி ஐகான் -->
+            <i class="bi bi-arrow-down"></i>
+        </div>
+    </div>
+    <!-- ================================================================================= -->
+    <!-- 🔄 ஸ்க்ரோல் டவுன் பேட்ஜ் பகுதி முடிவு                                                -->
+    <!-- ================================================================================= -->
+
+
 
     <script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
 

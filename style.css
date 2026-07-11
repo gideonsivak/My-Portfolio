@@ -173,7 +173,7 @@ html, body {
 
 .hero-section {
     /* பேக்ரவுண்ட் இமேஜ் மற்றும் அதன் கச்சிதமான லாக் பொசிஷன் */
-    background-image: url('ASSETS/Backroung\ Img.jpg'); 
+    background-image: url('ASSETS/Backround\ Img.jpg'); 
     background-size: cover;
     background-position: center right;
     background-repeat: no-repeat;
